@@ -1,0 +1,13 @@
+photos:
+  - place: Sydney
+    image: ./assets/img/travel/sydney.jpg
+  - place: Phu Quoc
+    image: ./assets/img/travel/phu-quoc.jpg
+  - place: Barcelona
+    image: ./assets/img/travel/barcelona.jpg
+  - place: Vancouver
+    image: ./assets/img/travel/vancouver.jpg
+  - place: Hangzhou
+    image: ./assets/img/travel/hangzhou.jpg
+  - place: Seoul
+    image: ./assets/img/travel/seoul.jpg

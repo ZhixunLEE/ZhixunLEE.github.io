@@ -1,0 +1,50 @@
+main:
+  - title: "Every Step Evolves: Scaling Reinforcement Learning for Trillion-Scale Thinking Model"
+    category: "Large Language Models"
+    description: "The technical report of Ring-1T, the first open-source trillion-scale thinking model, describing how reinforcement learning is scaled end-to-end for a 1T-parameter MoE — with results competitive with leading proprietary models across math, coding, agentic and creative-writing benchmarks."
+    image: ./assets/img/research/ring-1t.jpg
+    paper: https://arxiv.org/pdf/2510.18855?
+    model: https://huggingface.co/inclusionAI/Ring-1T
+
+  - title: "Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems"
+    category: "Large Language Models"
+    description: "A communication-pruning pipeline for LLM-based multi-agent systems (AgentPrune) that removes redundant inter-agent messages, substantially cutting token cost while preserving or improving task performance."
+    image: ./assets/img/Agentprune.png
+    paper: https://arxiv.org/pdf/2410.02506
+    code: https://github.com/yanweiyue/AgentPrune
+
+  - title: "BlenderWorld: Benchmarking Visual Agents for 3D Creation from Real-World References"
+    category: "Large Language Models"
+    description: "A 223-task benchmark that evaluates visual agents on end-to-end 3D creation inside Blender, guided by real-world references — spanning spaces &amp; environments, design &amp; engineering, characters &amp; creatures, and motion &amp; visual storytelling."
+    image: ./assets/img/research/blenderworld.jpg
+    paper: https://arxiv.org/pdf/2610.23986
+    code: https://github.com/QwenLM/BlenderWorld
+    page: https://blenderworld.github.io/
+
+  - title: "GSLB: The Graph Structure Learning Benchmark"
+    category: "Data Mining"
+    description: "Graph structure learning (GSL) methods are usually evaluated with different datasets, learners and pipelines, making results hard to compare. GSLB unifies the whole workflow — input graphs, graph learners, sparsification post-processing and downstream encoders — in one modular codebase, and benchmarks representative GSL methods across diverse datasets."
+    image: ./assets/img/research/gslb.jpg
+    paper: https://proceedings.neurips.cc/paper_files/paper/2023/file/60bc87f3cf5257579435d92ec12c761b-Paper-Datasets_and_Benchmarks.pdf
+    code: https://github.com/GSL-Benchmark/GSLB
+
+  - title: "Rethinking Fair Graph Neural Networks from Re-balancing"
+    category: "Data Mining"
+    description: "FairGB re-examines fairness in graph neural networks through re-balancing: it attributes demographic disparity to class imbalance and topology bias, and mitigates both with gradient-guided re-weighting and topology re-balancing — improving fairness and accuracy without relying on sensitive attributes at inference time."
+    image: ./assets/img/FairGB.jpeg
+    paper: https://arxiv.org/pdf/2407.11624
+    code: https://github.com/ZhixunLEE/FairGB
+
+  - title: "A survey of graph meets large language model: Progress and future directions"
+    category: "Data Mining"
+    description: "A comprehensive survey of the intersection between graph learning and large language models, organizing existing work into LLMs as enhancers, predictors and aligners of graph models, alongside benchmarks, open problems and future directions."
+    image: ./assets/img/research/graph-llm-survey.jpg
+    paper: https://arxiv.org/pdf/2311.12399
+    code: https://github.com/yhLeeeee/Awesome-LLMs-in-Graph-tasks
+
+  - title: "Materials Generation in the Era of Artificial Intelligence: A Comprehensive Survey"
+    category: "AI for Science"
+    description: "A comprehensive survey of AI-driven materials generation, covering generative models for crystal-structure generation, standardization and stability screening (thermodynamic and kinetic), and downstream applications such as catalysts, energy materials and structure refinement."
+    image: ./assets/img/research/materials-generation.jpg
+    paper: https://arxiv.org/pdf/2505.16379
+    code: https://github.com/ZhixunLEE/Awesome-AI-for-Materials-Generation

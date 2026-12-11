@@ -1,14 +1,13 @@
-# Basic Information 
-title: Zhixun Li<br>(李志勋)
-position: PhD Student
+# Basic Information
+title: Zhixun Li
+position: PhD Candidate
 affiliation: The Chinese University of Hong Kong
 email: zxli [at] se (dot) cuhk (dot) edu (dot) hk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Zhixun Li, LLM post-training, AI for Science, graph learning, CUHK
+description: Zhixun Li is a PhD candidate at The Chinese University of Hong Kong working on LLM post-training, AI for Science and data mining.
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -16,22 +15,18 @@ google_scholar: https://scholar.google.com/citations?user=l0W7XHoAAAAJ&hl=en
 # cv_link: assets/files/curriculum_vitae.pdf
 github_link: https://github.com/ZhixunLEE
 wechat_link: assets/img/Wechat.jpeg
-# linkedin: https://www.linkedin.com/in/
+linkedin: https://www.linkedin.com/in/zhixun-li-42811425b/
 # twitter: https://x.com/
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/im.jpeg
+avatar: ./assets/img/portrait-sea.jpg
 favicon: ./assets/img/huggingface.png
 favicon_dark: ./assets/img/huggingface.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: false
-
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
-auto_dark_mode: true
 
 # Font
 # You can use this option to choose between Serif or Sans Serif fonts.
@@ -40,10 +35,6 @@ font: "Serif" # or "Sans Serif"
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
 google_analytics: UA-111540567-4
-
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
-remote_theme: yaoyao-liu/minimal-light
 
 # The following files will be removed from the generated website.
 exclude:
