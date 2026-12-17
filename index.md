@@ -64,6 +64,7 @@ layout: homepage
 <div class="news-card" id="news">
   <h3>Recent News</h3>
   <ul>
+    <li><span class="news-date">[Dec 2026]</span> <a href="https://blenderworld.github.io/" target="_blank" rel="noopener">BlenderWorld</a> has been accepted by ICLR 2027. Everyone is welcome to try it out!</li>
     <li><span class="news-date">[Nov 2026]</span> <strong>Qwen4-Max</strong> released — your new teammate. More details in this <a href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener">link</a>.</li>
     <li><span class="news-date">[Sep 2026]</span> One paper about AI-assisted drug discovery has been accepted as a <strong>Spotlight</strong> by NeurIPS 2026.</li>
     <li><span class="news-date">[Aug 2026]</span> We released <strong>Qwen3.8-Max</strong>, a new bar for coding and cowork with 2.4 trillion parameters. More details in this <a href="https://qwen.ai/blog?id=qwen3.8" target="_blank" rel="noopener">link</a>.</li>
